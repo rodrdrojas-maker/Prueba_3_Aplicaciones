@@ -1,0 +1,1 @@
+Esta es la prueba de que esta funcionando todo el procedimiento tanto de la instalacion de la instancia, la conexcion a travez de VS code con remote-ssh y todo el git funcionando.
